@@ -41,7 +41,6 @@
         {"@type": "Person", "name": "Shivani Kamtikar", "url": "https://shivanikamtikar.github.io/"},
         {"@type": "Person", "name": "Ninad Khargonkar"},
         {"@type": "Person", "name": "Joao Marcos Correia Marques"},
-        {"@type": "Person", "name": "Aditya Mehrotra"},
         {"@type": "Person", "name": "Mudit Agrawal"},
         {"@type": "Person", "name": "Harpreet Sawhney"}
       ],
@@ -136,7 +135,7 @@
         }
 
         .paper-fig {
-            width: 100%;
+            width: 80%;
             border-radius: 10px;
             border: 1px solid #e8e8e8;
             display: block;
@@ -230,7 +229,6 @@
                             </span>
                             <span class="author-block">Ninad Khargonkar<sup>1</sup>,</span>
                             <span class="author-block">Joao Marcos Correia Marques<sup>1</sup>,</span>
-                            <span class="author-block">Aditya Mehrotra<sup>1</sup>,</span>
                             <span class="author-block">Mudit Agrawal<sup>1</sup>,</span>
                             <span class="author-block">Harpreet Sawhney<sup>1</sup></span>
                         </div>
@@ -243,17 +241,18 @@
                         </div>
 
                         <div class="is-size-6" style="margin-top: 0.4rem; color: #555;">
-                            Contact: <a href="mailto:skk7@illinois.edu">skk7@illinois.edu</a>
+                            Contact: <a href="mailto:ninadkk@amazon.com">ninadkk@amazon.com</a>
                         </div>
 
                         <div class="column has-text-centered">
                             <div class="publication-links">
-                                <!-- Paper PDF -->
+                                <!-- Paper PDF: coming soon (official ICLR version) -->
                                 <span class="link-block">
-                                    <a href="./static/BDM_ICLR2027.pdf" target="_blank" rel="noopener noreferrer"
-                                        class="external-link button is-normal is-rounded is-dark">
+                                    <a href="#" title="Coming Soon"
+                                        class="external-link button is-normal is-rounded is-dark"
+                                        style="cursor: default; opacity: 0.7;" onclick="return false;">
                                         <span class="icon"><i class="fas fa-file-pdf"></i></span>
-                                        <span>Paper</span>
+                                        <span>Paper (Coming Soon)</span>
                                     </a>
                                 </span>
                                 <!-- arXiv: coming soon -->
@@ -287,8 +286,8 @@
         <div class="hero-body" style="padding-top: 0; padding-bottom: 2rem;">
             <div class="container is-max-desktop">
                 <img src="images/fig1.png" alt="Blade-sweep stowing task: pre- and post-stow views of a bin, and the robot blade sweeping items to open space"
-                    class="paper-fig" style="width: 80%;">
-                <p class="fig-caption" style="width: 80%; margin-left: auto; margin-right: auto;">
+                    class="paper-fig" style="width: 60%;">
+                <p class="fig-caption" style="width: 60%; margin-left: auto; margin-right: auto;">
                     <strong>Blade-sweep stowing.</strong> A thin blade is inserted into a packed fabric bin and swept
                     to make room for a new item. The items the blade will touch are often hidden in the pre-stow view,
                     so bins that look alike can produce very different force traces and outcomes.
@@ -423,8 +422,8 @@
                 <div class="column">
                     <h2 class="title is-3">Method</h2>
 
-                    <div style="margin: 0 auto 1rem; max-width: 960px;">
-                        <img src="images/pipeline.png" alt="BDM architecture overview" class="paper-fig">
+                    <div style="margin: 0 auto 1rem; max-width: 820px;">
+                        <img src="images/pipeline.png" alt="BDM architecture overview" class="paper-fig" style="width: 100%;">
                         <p class="fig-caption">
                             <strong>BDM overview.</strong> A factored flow-matching DiT, conditioned only on
                             pre-contact signals (frozen DINOv3 pre-stow image features, segmentation, depth, and the
@@ -625,7 +624,7 @@
                     <img src="images/quals_main.png"
                         alt="Predicted force/torque and trajectory distributions versus ground truth, with pre- and post-stow images, for three stow cycles"
                         class="paper-fig">
-                    <p class="fig-caption">
+                    <p class="fig-caption" style="width: 80%; margin-left: auto; margin-right: auto;">
                         Each row is one stow episode. Left: BDM's predictive distribution (blue; light traces are
                         samples, dark line is the mean, band is the 10&ndash;90% interval) against the ground truth
                         (black) for force and end-effector position; the yellow region marks the sweep phase. Right:
@@ -713,12 +712,12 @@
                     <div class="columns is-vcentered">
                         <div class="column is-half">
                             <img src="images/pipeline_chunk.png" alt="Online-forecasting (chunking) pipeline"
-                                class="paper-fig" loading="lazy">
+                                class="paper-fig" style="width: 100%;" loading="lazy">
                         </div>
                         <div class="column is-half">
                             <img src="images/chunk_qual.png"
                                 alt="Qualitative online forecasts: observed prefix, forecast horizon and ground truth"
-                                class="paper-fig" loading="lazy">
+                                class="paper-fig" style="width: 100%;" loading="lazy">
                         </div>
                     </div>
                 </div>
@@ -739,7 +738,7 @@
                 </button>
                 <pre><code id="bibtex-content">@inproceedings{kamtikar2027ifeelhowyousee,
   title={I Feel How You See: A Dynamics Model for Predicting Forces and Kinematics for High-touch Robotic Manipulation},
-  author={Shivani Kamtikar and Ninad Khargonkar and Joao Marcos Correia Marques and Aditya Mehrotra and Mudit Agrawal and Harpreet Sawhney},
+  author={Shivani Kamtikar and Ninad Khargonkar and Joao Marcos Correia Marques and Mudit Agrawal and Harpreet Sawhney},
   booktitle={International Conference on Learning Representations (ICLR)},
   year={2027}
 }</code></pre>
@@ -751,8 +750,7 @@
     <footer class="footer">
         <div class="container">
             <div class="content has-text-centered">
-                <a class="icon-link" href="./static/BDM_ICLR2027.pdf" title="Paper PDF" target="_blank"
-                    rel="noopener noreferrer">
+                <a class="icon-link" href="#" title="Paper (coming soon)" style="pointer-events: none; opacity: 0.5;">
                     <i class="fas fa-file-pdf"></i>
                 </a>
                 <a class="icon-link" href="#" title="arXiv (coming soon)" style="pointer-events: none; opacity: 0.5;">
