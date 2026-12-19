@@ -264,13 +264,23 @@
                                         <span>arXiv (Coming Soon)</span>
                                     </a>
                                 </span>
-                                <!-- Dataset: coming soon -->
+                                <!-- Dataset: ARMBench -->
                                 <span class="link-block">
-                                    <a href="#" title="Coming Soon"
-                                        class="external-link button is-normal is-rounded is-dark"
-                                        style="cursor: default; opacity: 0.7;" onclick="return false;">
+                                    <a href="https://www.armbench.com/bin_dynamics.html" target="_blank"
+                                        rel="noopener noreferrer" title="ARMBench Bin Dynamics dataset (Amazon Robotics Benchmark)"
+                                        class="external-link button is-normal is-rounded is-dark">
                                         <span class="icon"><i class="fas fa-database"></i></span>
-                                        <span>Dataset (Coming Soon)</span>
+                                        <span>Dataset (ARMBench)</span>
+                                    </a>
+                                </span>
+                                <!-- Dataset: Hugging Face -->
+                                <span class="link-block">
+                                    <a href="https://huggingface.co/datasets/amazon/armbench-bin-dynamics"
+                                        target="_blank" rel="noopener noreferrer"
+                                        title="ARMBench Bin Dynamics dataset on Hugging Face"
+                                        class="external-link button is-normal is-rounded is-dark">
+                                        <span class="icon">&#129303;</span>
+                                        <span>Hugging Face</span>
                                     </a>
                                 </span>
                             </div>
@@ -286,8 +296,8 @@
         <div class="hero-body" style="padding-top: 0; padding-bottom: 2rem;">
             <div class="container is-max-desktop">
                 <img src="images/fig1.png" alt="Blade-sweep stowing task: pre- and post-stow views of a bin, and the robot blade sweeping items to open space"
-                    class="paper-fig" style="width: 60%;">
-                <p class="fig-caption" style="width: 60%; margin-left: auto; margin-right: auto;">
+                    class="paper-fig" style="width: 70%;">
+                <p class="fig-caption" style="width: 70%; margin-left: auto; margin-right: auto;">
                     <strong>Blade-sweep stowing.</strong> A thin blade is inserted into a packed fabric bin and swept
                     to make room for a new item. The items the blade will touch are often hidden in the pre-stow view,
                     so bins that look alike can produce very different force traces and outcomes.
@@ -719,6 +729,27 @@
                                 alt="Qualitative online forecasts: observed prefix, forecast horizon and ground truth"
                                 class="paper-fig" style="width: 100%;" loading="lazy">
                         </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== DATASET ===== -->
+    <section class="section" id="Dataset" style="background: #fafafa; padding-top: 3rem; padding-bottom: 3rem;">
+        <div class="container is-max-desktop">
+            <div class="columns is-centered has-text-centered">
+                <div class="column is-four-fifths">
+                    <h2 class="title is-3">Dataset</h2>
+                    <div class="content has-text-justified">
+                        <p>
+                            The bin-dynamics data used in this work is publicly released as part of the Amazon
+                            Robotics Benchmark (ARMBench). It is available from the
+                            <a href="https://www.armbench.com/bin_dynamics.html" target="_blank"
+                                rel="noopener noreferrer">ARMBench Bin Dynamics page</a> and on
+                            <a href="https://huggingface.co/datasets/amazon/armbench-bin-dynamics" target="_blank"
+                                rel="noopener noreferrer">Hugging Face</a>.
+                        </p>
                     </div>
                 </div>
             </div>
