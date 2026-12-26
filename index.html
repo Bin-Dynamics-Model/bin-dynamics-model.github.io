@@ -205,6 +205,39 @@
             color: #777;
             text-align: left;
         }
+
+        /* ======= PHONE LAYOUT ======= */
+        @media screen and (max-width: 768px) {
+            .hero-body { padding: 2rem 1rem; }
+            .section { padding: 2rem 1rem; }
+            .publication-title { font-size: 1.75rem !important; line-height: 1.25; }
+            .publication-venue { font-size: 1.15rem !important; }
+            .publication-authors { font-size: 1rem !important; }
+            .publication-links .button { font-size: 0.85rem; }
+
+            /* figures use the full screen width */
+            .paper-fig,
+            .fig-caption { width: 100% !important; }
+
+            /* justified text leaves big gaps on narrow screens */
+            .has-text-justified,
+            .fig-caption,
+            .stage-card p { text-align: left !important; }
+
+            .title.is-3 { font-size: 1.5rem; }
+            .result-title { font-size: 1rem; margin-top: 1.5rem; }
+
+            /* stat boxes: one per row, number beside label */
+            .stat-col { flex: none; width: 100%; padding-top: 0.35rem; padding-bottom: 0.35rem; }
+            .stat-box { display: flex; align-items: center; gap: 1rem; text-align: left; padding: 0.8rem 1rem; }
+            .stat-box .stat-number { font-size: 1.6rem; min-width: 5.2rem; }
+            .stat-box .stat-label { margin-top: 0; }
+
+            .stage-card { padding: 1.1rem; }
+            table.results-table { font-size: 0.75rem; }
+            .results-table-wrap { -webkit-overflow-scrolling: touch; }
+            .bibtex-container pre { font-size: 0.7rem; }
+        }
     </style>
 </head>
 
@@ -343,21 +376,21 @@
             <div class="columns is-centered">
                 <div class="column is-four-fifths">
                     <div class="columns is-mobile is-multiline is-centered">
-                        <div class="column is-one-third-tablet is-half-mobile">
+                        <div class="column is-one-third-tablet stat-col">
                             <div class="stat-box">
                                 <div class="stat-number">~75%</div>
                                 <div class="stat-label">Lower trajectory CRPS than the strongest generative baseline
                                     (&pi;<sub>0.5</sub>)</div>
                             </div>
                         </div>
-                        <div class="column is-one-third-tablet is-half-mobile">
+                        <div class="column is-one-third-tablet stat-col">
                             <div class="stat-box">
                                 <div class="stat-number">~26%</div>
                                 <div class="stat-label">Lower trajectory RMSE than the strongest baseline overall
                                     (ForceVLA)</div>
                             </div>
                         </div>
-                        <div class="column is-one-third-tablet is-half-mobile">
+                        <div class="column is-one-third-tablet stat-col">
                             <div class="stat-box">
                                 <div class="stat-number">~250K</div>
                                 <div class="stat-label">Real-robot sweep cycles used for training and evaluation</div>
